@@ -1,6 +1,6 @@
 # Gerenciador de Tarefas em Python
 
-Programa de linha de comando feito em **Python** durante meus estudos de programação.
+Programa de linha de comando feito em **Python** enquanto começo a estudar a linguagem. É um projeto de estudo de quem está começando.
 
 ## O que ele faz
 
